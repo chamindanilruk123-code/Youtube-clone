@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>YouTube Style Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1 class="logo">MyTube</h1>
+    <input type="text" placeholder="Search" class="search">
+  </header>
+
+  <!-- Main Content -->
+  <div class="container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <a href="#">🏠 Home</a>
+      <a href="#">🔥 Trending</a>
+      <a href="#">📺 Subscriptions</a>
+    </aside>
+
+    <!-- Videos -->
+    <main class="videos">
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+          frameborder="0" allowfullscreen></iframe>
+        <h3>Sample Video</h3>
+        <p>My Channel</p>
+      </div>
+
+      <div class="video-card">
+        <iframe src="https://www.youtube.com/embed/9bZkp7q19f0"
+          frameborder="0" allowfullscreen></iframe>
+        <h3>Another Video</h3>
+        <p>Test Channel</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
