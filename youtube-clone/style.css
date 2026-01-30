@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: #ff0000;
+  color: white;
+}
+
+.logo {
+  margin-right: 20px;
+}
+
+.search {
+  width: 300px;
+  padding: 8px;
+}
+
+.container {
+  display: flex;
+}
+
+.sidebar {
+  width: 200px;
+  background: white;
+  padding: 15px;
+  height: 100vh;
+}
+
+.sidebar a {
+  display: block;
+  margin-bottom: 15px;
+  text-decoration: none;
+  color: black;
+}
+
+.videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  flex: 1;
+}
+
+.video-card {
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.video-card iframe {
+  width: 100%;
+  height: 150px;
+}
